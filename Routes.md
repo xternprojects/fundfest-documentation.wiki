@@ -1,4 +1,4 @@
-<b>Base URL: ???</b>
+<b>Base URL: https://fundfest-backend.herokuapp.com/api</b>
 
 ### GET /projects?page=NUMBER
 
@@ -18,7 +18,7 @@
         ]
     }
 
-### POST /project
+### POST /projects
 
 <i>Request:</i>
 
