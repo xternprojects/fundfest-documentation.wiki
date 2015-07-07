@@ -1,1 +1,1 @@
-Will replace with notes from each weekly meeting.
+### [07/06/15 Fundfest Management Meeting](https://github.com/xternprojects/fundfest-documentation/blob/master/Meeting%20Notes/FundFest%20Management%20Meeting%2007-06-15.md)
